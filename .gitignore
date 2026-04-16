@@ -1,0 +1,16 @@
+# Data files (large binaries)
+cifar-10-batches-py/
+cifar-10-python.tar.gz
+CSCI566_hw1.zip
+
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
